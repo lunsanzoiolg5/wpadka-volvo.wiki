@@ -1,0 +1,1 @@
+[wpadka volvo](http://www.cda.pl/video/498394e2)? Nie tym razem, w ramach programu IntelliSafe firma Volvo opracowała system, który ogranicza ryzyko długotrwałych urazów nawet o 50 procent.
